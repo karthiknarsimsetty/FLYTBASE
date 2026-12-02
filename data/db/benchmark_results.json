@@ -1,0 +1,42 @@
+[
+  {
+    "total_frames": 500,
+    "analyzed_frames": 125,
+    "gate_reduction_pct": 75.0,
+    "total_ms": 11.55,
+    "throughput_fps": 43290.0,
+    "alerts": 6,
+    "fts_query_ms": 0.391,
+    "fts_hits": 3
+  },
+  {
+    "total_frames": 1000,
+    "analyzed_frames": 242,
+    "gate_reduction_pct": 75.8,
+    "total_ms": 20.17,
+    "throughput_fps": 49578.6,
+    "alerts": 10,
+    "fts_query_ms": 0.34,
+    "fts_hits": 5
+  },
+  {
+    "total_frames": 2000,
+    "analyzed_frames": 487,
+    "gate_reduction_pct": 75.6,
+    "total_ms": 24.12,
+    "throughput_fps": 82918.7,
+    "alerts": 20,
+    "fts_query_ms": 0.638,
+    "fts_hits": 10
+  },
+  {
+    "total_frames": 5000,
+    "analyzed_frames": 1223,
+    "gate_reduction_pct": 75.5,
+    "total_ms": 57.73,
+    "throughput_fps": 86610.1,
+    "alerts": 43,
+    "fts_query_ms": 0.559,
+    "fts_hits": 25
+  }
+]
